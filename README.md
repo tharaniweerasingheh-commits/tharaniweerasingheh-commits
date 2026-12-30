@@ -1,6 +1,6 @@
 # Hi, I'm Tharani Hasara Weerasinghe
 
-BEng Software Engineering student at **Tampere University of Applied Sciences (TAMK)** based in Tampere, Finland. I build mobile, backend, and data-driven software, combining hands-on engineering with prior experience in demand planning, ERP systems, and analytics.
+BEng Software Engineering student at **Tampere University of Applied Sciences (TAMK)** based in Tampere, Finland, with prior experience in demand planning, ERP systems, sales administration, and data management. Fluent in English with **Finnish (A1–A2)**; open to temporary roles alongside studies and willing to relocate.
 
 ## Featured Project: Motion Sickness AI Demo (Demola Global)
 
@@ -19,15 +19,26 @@ Proof-of-concept **Edge AI** system developed during my Demola research internsh
 - **[nordic-drop](https://github.com/tharaniweerasingheh-commits/nordic-drop)** — Delivery marketplace application (Customer, Merchant, Courier) built for Finland using JavaScript.
 - **[trail-spotter](https://github.com/tharaniweerasingheh-commits/trail-spotter)** — React Native + Expo mobile app for trail weather, GPS distance, and saved spots.
 
-## Experience & Highlights
-- **Research Intern — Demola Global** (Edge AI in Vehicles, Tampere)
-- **Senior Executive, Demand Planning & Sales Administration — Keells Food Products PLC** (Power BI dashboards, ERP/data validation; Digitalization & Automation Award winner)
-- **Sprint Innovation Festival 2026 (TAMK)** — Collaborated on a digital app concept focused on psychological safety and community resilience.
+## Experience
+- **Research Intern (Edge AI in Vehicles)** — Demola Global, Tampere *(May 2026 – Jul 2026)*
+- **Senior Executive, Demand Planning & Sales Administration** — Keells Food Products PLC, Sri Lanka *(Feb 2022 – Sep 2025)* — Power BI dashboards, ERP/data validation, cross-functional reporting.
+- **Junior Executive, Planning** — ODEL PLC, Sri Lanka *(Jul 2017 – Jun 2020)* — Operational/market data analysis, inventory & supply chain tracking.
+- **Executive, Total Quality Management** — Lucky Lanka Milk Processing PLC, Sri Lanka *(Jun 2015 – Apr 2016)*
 
-## Tech Stack
-- **Languages & Web:** JavaScript, Python, Java, C++, HTML, SQL
-- **Data & Analytics:** Power BI, Excel, QlikView, MATLAB, R
-- **ERP & Platforms:** SAP, Oracle, IFS, Redis, PostgreSQL, React Native / Expo
+## Education
+- **BEng in Software Engineering (Ongoing)** — Tampere University of Applied Sciences *(since Sep 2025)*
+- **BSc / Bachelor of Physical Sciences** — University of Sri Jayewardenepura, Sri Lanka *(Jan 2011 – Jun 2015)* — Computer Science, Statistics, Mathematics
+
+## Awards, Hackathons & Volunteering
+- **Digitalization & Automation Award** — Keells Food Products PLC (John Keells Group), Consumer Food Excellence Awards 2024/2025
+- **Sprint Innovation Festival 2026 (TAMK)** — Digital app concept for psychological safety and community resilience
+- **Volunteer** — Finnish Red Cross, Tampere (food aid campaigns & community engagement)
+
+## Tech Stack & Languages
+- **Programming:** Java, C++, JavaScript, HTML, SQL, React Native / Expo
+- **Data & Analytics:** Power BI, MS Excel, QlikView, MATLAB, R, Redis, PostgreSQL
+- **ERP & Domain:** SAP, Oracle, IFS, product data management, technical documentation
+- **Languages:** English, Finnish (A1–A2)
 
 ## Connect
 - **LinkedIn:** [linkedin.com/in/tharani-hasara-weerasinghe-b4268b53](https://www.linkedin.com/in/tharani-hasara-weerasinghe-b4268b53)
